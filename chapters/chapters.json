@@ -1310,6 +1310,130 @@
         "sha256": "2ed8950d16df71fce7be4ff88f3ad05adce15f40f16b002811cdf2203473ceb5"
       },
       "pdf": "chapters/7/chapter-7.pdf"
+    },
+    {
+      "n": 8,
+      "title": "We Can See You",
+      "by": "",
+      "status": "complete",
+      "review": "passed",
+      "expectedPages": 21,
+      "cover": "chapters/8/cover.jpg",
+      "pages": [
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "290d5f62bdbf13acc40acb18dcb01fedd91f9f0f5e095de9818e200ec9c4e807"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "39843b6d518352554d8ae05e7f75b9eb1373a17c563990c826bca36a48c0b3ce"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "cee29ff95de1ca456ce1d3d4766aa0a0cd2daa619edbb7efc2bc45a1be2d093b"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "85b1e7395cb7283a1bd0d3f77257c2bcf49525abe07232fdc870f1e34b86ca86"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "114fb59e8d363ce3216087a27dca5553131e6e4648bd25a146ecfbf7cf639e60"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "7f5f03c47952b9c2fd7f1e6888201badd9459a25ad7925b19e6be025b24a6a34"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "8a7441b70901e012e67c365483f1fbbd5cdedf4ebfd49a01185e1be1eba1b9c0"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "db5b24496341a4b52d23f8c46a816afb2e84d2b65a738db20163e1b9f95868d6"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "31627ba879c0cb2f69a0f0310f4003c324bf2cd467c46cafe848e978fa0f078d"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "26cd23bddb00e27c128b84e1322aba5bc5e396c94a62ac3de3f6c645f6d94ec4"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "5c3e0b4948c615a21a4e777b080f251791403bfda1d1bb1747b403752066f0b8"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "951e84a6cbbd08483d5dd4ab1b62a8d4ba35d0aab76a89a0830bee4dc955f6b6"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "4e9f2d02164712144196e081c8812488af1197784b76e93bd854f1e0b7cf7b7c"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "2bd918590214c23a096ce17fdde30e11aae559075f85d7e4be7cdea9b74419dc"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "ebfeda069b70bd6650be7d0c5d4e653672d5f180e59d104b810ab29f04a1f92b"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "2ad857bcacc2ca95fcf598f834badfe3dadb951fd4a6cba74df6fd1a10d8b350"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "d5ce6d88fef94f676abef32df0f7c091391ff489d1861cbac4f58961a0054b66"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "96a4ad5ba4dbf731d0f1000f1f41a4daf9b91f06cd9d1efea3285b0cdd4d942a"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "1bf3ae5b8da9ee5bdc532b4bf95b2e6695975d51c5360a10f80b448d7353822d"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "ad50a1ec5af5ba49715ad595ce6a33b70a2a94c911e42d56bfd5072b1345c4e8"
+        },
+        {
+          "w": 1536,
+          "h": 1024,
+          "sha256": "ae59d7c6afca60c675ea32dc436833c5eab65cecfd7bd435e7111b6356c18373"
+        }
+      ],
+      "coverThumb": "chapters/8/cover-thumb.jpg",
+      "coverPage": {
+        "src": "chapters/8/cover.jpg",
+        "w": 1024,
+        "h": 1536,
+        "sha256": "aa5de771fbd5bdcd816ca214f3c193be2f12aa5b064f5e990492e6c619f13f7c"
+      },
+      "pdf": "chapters/8/chapter-8.pdf"
     }
   ]
 }
