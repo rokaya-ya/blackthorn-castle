@@ -1318,7 +1318,7 @@
       "status": "complete",
       "review": "passed",
       "expectedPages": 21,
-      "cover": "chapters/8/cover.jpg",
+      "cover": "chapters/8/cover-8b1-refined.jpg",
       "pages": [
         {
           "w": 1536,
@@ -1426,12 +1426,12 @@
           "sha256": "ae59d7c6afca60c675ea32dc436833c5eab65cecfd7bd435e7111b6356c18373"
         }
       ],
-      "coverThumb": "chapters/8/cover-thumb.jpg",
+      "coverThumb": "chapters/8/cover-8b1-refined-thumb.jpg",
       "coverPage": {
-        "src": "chapters/8/cover.jpg",
+        "src": "chapters/8/cover-8b1-refined.jpg",
         "w": 1024,
         "h": 1536,
-        "sha256": "aa5de771fbd5bdcd816ca214f3c193be2f12aa5b064f5e990492e6c619f13f7c"
+        "sha256": "f50db247c7ce922928687c0f0be69ff7b79dd5411c3679bdcb4fb87376be099f"
       },
       "pdf": "chapters/8/chapter-8.pdf"
     }
